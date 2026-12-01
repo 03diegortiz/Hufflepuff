@@ -107,39 +107,27 @@ h1 {
 
 
 /* Notes */
-#notes {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    background-color: rgb(218, 219, 220);
+.card-notes {
+    border-top: 2px solid rgb(217, 184, 64);
+    margin-top: 15px;
+    padding: 10px;
+    padding-left: 0px;
 }
 
-#notesTitle {
-    text-align: center;
-    border-top: 2px solid black;
-    border-bottom: 2px solid black;
-    padding: 15px;
-    background-color: rgba(120, 124, 218, 0.374);
-    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
-}
-
-.notes-card {
-    border: 1px solid black;
-    padding: 15px;
-    background-color: rgb(233, 235, 237);
-    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
-}
-
-.notes-card h3 {
-    font-size: 16px;
+.card-notes h3 {
+    color: rgb(217, 184, 64);
     text-align: left;
-    padding-bottom: 5px;
-    border-bottom: 1.5px solid black;
 }
 
-.notes-card button {
-    align-items: end;
-    background-color: rgb(223, 197, 52);
+.card-notes p {
+    text-align: left;
+    overflow-wrap: break-word;
+}
+
+.remove-btn, .remove-notes-btn {
+    background-color: rgb(217, 184, 64);
+    border-radius: 5px;
+    border: 1px solid black;
 }
 
 /* Footer */
@@ -169,15 +157,11 @@ footer {
         width: 95%;
     }
 
-    #notes {
-        grid-template-columns: 1fr;
-    }
-
     footer {
         font-size: 12px;
     }
 
     #fav-container {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 1fr;
     }
 }
