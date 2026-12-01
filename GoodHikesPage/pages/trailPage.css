@@ -251,4 +251,8 @@ footer {
     header h2 {
         font-size: 15px;
     }
+
+    .notes-buttons {
+        max-width: 100px;
+    }
 }
