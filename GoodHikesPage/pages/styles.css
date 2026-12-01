@@ -156,7 +156,17 @@ article div a:hover {
     transform: scale(1.1);
 }
 
+/* Center homepage tab and favortie tab */
 
+header nav.vertical ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    list-style: none;
+    padding: 10px 0;
+    margin: 0;
+}
 /* Footer */
 footer {
     background-color: rgb(5, 4, 57);

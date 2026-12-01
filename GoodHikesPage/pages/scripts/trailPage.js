@@ -25,7 +25,21 @@ if (selectedHike) {
 
 //function to assign content to trailPage.html page
 function assignHikeContent() {
-    document.querySelector("#hikeName").textContent = selectedHike.name;
+
+    // Assign park symbol based on the trail location
+    let parkSymbol = "";
+
+    if (selectedHike.location === "Mount Rainier National Park") {
+        parkSymbol = "🗻";
+    } else if (selectedHike.location === "Olympic National Park") {
+        parkSymbol = "🌳";
+    } else if (selectedHike.location === "North Cascades National Park" ||
+               selectedHike.location === "Ross Lake National Recreation Area") {
+        parkSymbol = "🏞️";
+    }
+
+    document.querySelector("#hikeName").textContent = parkSymbol + " " + selectedHike.name;
+
     document.querySelector("#Location").textContent = selectedHike.location;
     document.querySelector("#Difficulty").textContent = selectedHike.difficulty;
     document.querySelector("#TrailType").textContent = selectedHike.trailType;
