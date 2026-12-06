@@ -19,7 +19,6 @@ function addToFavorites() {
     
     console.log(localStorage.getItem("favorites"));
 }
-
 //function that displays trail-cards
 function displayFavorites() {
     //check for saved hikes in local storage
