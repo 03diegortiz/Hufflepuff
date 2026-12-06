@@ -80,7 +80,7 @@ function displayFavorites() {
             //Only display notes section if the hike has notes
             if (notesContainer.children.length > 0) {
                 const notesTitle = document.createElement("h3");
-                notesTitle.textContent = "Notes";
+                notesTitle.textContent = "Personal Notes";
 
                 notesContainer.prepend(notesTitle);
 
@@ -152,7 +152,7 @@ function displayFavorites() {
 /* ADD NOTES */
 function addNotes() {
     const notes = document.getElementById("hikeNotes").value;
-
+    
     let savedNotes = [];
     let storedNotes = localStorage.getItem("hikeNotes");
 
@@ -168,4 +168,44 @@ function addNotes() {
 
     //Automatically add hike to favorites
     addToFavorites();
+
+    //Clear textarea after saving note
+    document.getElementById("hikeNotes").value = "";
+}
+
+
+/* ADD GUIDE NOTES */
+function addGuideNotes() {
+    const guideNoteInput = document.getElementById("guideNotes").value;
+    const guideNotesUL =  document.getElementById("guideNotesUL");
+
+    const defaultText = document.getElementById("defaultText");
+
+    if (defaultText !== null) {
+        defaultText.remove();
+    }
+
+    const guideNote = document.createElement("li");
+    guideNote.textContent = guideNoteInput;
+
+    guideNotesUL.appendChild(guideNote);
+}
+
+function removeGuideNote() {
+    const guideNotesUL = document.getElementById("guideNotesUL");
+
+    if (guideNotesUL.children.length > 0) {
+        guideNotesUL.lastElementChild.remove();
+    }
+
+    if (guideNotesUL.children.length === 0 &&
+        document.getElementById("defaultText") === null) {
+
+        const defaultText = document.createElement("p");
+        defaultText.id = "defaultText";
+        defaultText.textContent = "No notes.";
+
+        guideNotesContainer.appendChild(defaultText);
+    }
+
 }

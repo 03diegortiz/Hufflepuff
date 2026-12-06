@@ -54,11 +54,11 @@
                 </section>
 
                 <section class="notes">
-                    <h2>Notes</h2>
+                    <h2>Personal Notes</h2>
 
-                    <textarea id="hikeNotes" name="hikeNotes" rows="8" cols="40" placeholder="Write your hiking notes here"></textarea>
+                    <textarea id="hikeNotes" name="hikeNotes" rows="2" cols="40" placeholder="Write your personal hiking notes here..."></textarea>
                     <div class="notes-buttons">
-                        <button type="button" id="addNotes" onclick="addNotes()">Add Notes</button>
+                        <button type="button" id="addNotes" onclick="addNotes()">Add Note</button>
                         <button type="button" id="favorites" onclick="addToFavorites()">Add to Favorites</button>
                     </div>
 
@@ -70,10 +70,24 @@
                         
                         <div id="forecast"></div>
                     </div>
-                    
                 </section>
             </div>
         </main>
+
+        <section id="guideNotesSection">
+            <h2>Instructor Notes</h2>
+
+            <div id="guideNotesContainer">
+                <p id="defaultText">No notes.</p>
+                <ul id="guideNotesUL"></ul>
+            </div>
+
+            <textarea name="guideNotes" id="guideNotes" rows="4" cols="40" placeholder="Add Guide Notes..."></textarea>
+            <div id="guide-button-container">
+                <button type="button" id="guide" onclick="addGuideNotes()">Add Note</button>
+                <button type="button" id="removeGuideNote" onclick="removeGuideNote()">Remove Note</button>
+            </div>
+        </section>
 
         <footer>
          Good Hike Trails &copy; 2026 All Rights Reserved
