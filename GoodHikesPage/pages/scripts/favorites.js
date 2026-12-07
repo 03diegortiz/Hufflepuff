@@ -189,6 +189,9 @@ function addGuideNotes() {
     guideNote.textContent = guideNoteInput;
 
     guideNotesUL.appendChild(guideNote);
+
+    //Clear textarea after saving note
+    document.getElementById("guideNotes").value = "";
 }
 
 function removeGuideNote() {
