@@ -269,7 +269,7 @@ const hikes = [
     {
         id: "rainy-lake",
         name: "Rainy Lake Trail",
-        location: "North Cascades National Park ",
+        location: "North Cascades National Park",
         difficulty: "Easy",
         trailType: "Unknown",
         distance: 2,
@@ -282,7 +282,7 @@ const hikes = [
         image: "../images/RainyLake.jpg",
         map: "../images/RainyLakeMap.jpg",
         latitude: 48.518,
-    longitude: -120.735
+        longitude: -120.735
     },
 
     {
